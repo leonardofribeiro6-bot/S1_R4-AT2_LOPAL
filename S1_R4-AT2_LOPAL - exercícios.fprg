@@ -4,22 +4,24 @@
         <attribute name="name" value="S1_R4-AT2_LOPAL - exerc&#237;cio 1 - n&#250;mero par ou &#237;mpar"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 11:25:05 "/>
+        <attribute name="saved" value="2026-04-13 12:55:10 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODM3OzIwMjYtMDQtMTM7IjA4OjM0OjQ3ICI7MjQyMg=="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM3OzIwMjYtMDQtMTM7IjExOjI1OjA1ICI7MzsyNTIw"/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM3OzIwMjYtMDQtMTM7IjEyOjU1OjEwICI7NDsyNTIx"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="altura" type="Real" array="False" size=""/>
-            <output expression="&quot;Digite a sua altura em metros(exemplo: 1.70)&quot;" newline="True"/>
-            <input variable="altura"/>
-            <if expression="altura &gt;= 1.40">
+            <declare name="senha1, senha2" type="String" array="False" size=""/>
+            <output expression="&quot;digite sua senha&quot;" newline="True"/>
+            <input variable="senha1"/>
+            <output expression="&quot;confirme sua senha&quot;" newline="True"/>
+            <input variable="senha2"/>
+            <if expression="senha1 = senha2">
                 <then>
-                    <output expression="&quot;voc&#234; pode entrar no brinquedo!&quot;" newline="True"/>
+                    <output expression="&quot;acesso permitido.&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;voc&#234; n&#227;o pode entrar no brinquedo...&quot;" newline="True"/>
+                    <output expression="&quot;acesso negado.&quot;" newline="True"/>
                 </else>
             </if>
         </body>
