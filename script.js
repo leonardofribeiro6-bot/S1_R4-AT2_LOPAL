@@ -1,15 +1,12 @@
-let valorCompra = Number(prompt("Digite o valor de sua compra"));
-let valorDescontado = valorCompra * 0.02;
-let valorFinal = valorCompra - valorDescontado;
-
-if (isNaN(valorCompra)){ 
-    alert("você não digitou um número, pelo amor de Deus né!")
+let altura = Number(prompt("Digite a sua altura em metros(exemplo: 1.70)"))
+if (isNaN(altura)) {
+    alert("digite um valor numérico")
 }
-else{
-    if(valorCompra >= 150){
-        alert("o valor descontado é igual a " + valorDescontado.toFixed(2) + ", sendo assim, o valor final de sua compra é " + valorFinal.toFixed(2) + "reais!")
+else {
+    if (altura >= 1.40) {
+        alert("você pode entrar no brinquedo!")
     }
-    else{
-         alert("parabéns! você ganhou " + valorDescontado.toFixed(2) + " reais de cashback! e o valor final de sua compra é " + valorCompra)
+    else {
+        alert("você não pode entrar no brinquedo...")
     }
 }

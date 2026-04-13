@@ -4,24 +4,22 @@
         <attribute name="name" value="S1_R4-AT2_LOPAL - exerc&#237;cio 1 - n&#250;mero par ou &#237;mpar"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 10:30:30 "/>
+        <attribute name="saved" value="2026-04-13 11:25:05 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODM3OzIwMjYtMDQtMTM7IjA4OjM0OjQ3ICI7MjQyMg=="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM3OzIwMjYtMDQtMTM7IjEwOjMwOjMwICI7MjsyNTEy"/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM3OzIwMjYtMDQtMTM7IjExOjI1OjA1ICI7MzsyNTIw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="valorCompra, valorDescontado, valorFinal" type="Real" array="False" size=""/>
-            <output expression="&quot;Digite o valor total da sua compra&quot;" newline="True"/>
-            <input variable="valorCompra"/>
-            <assign variable="valorDescontado" expression="valorCompra * 0.02"/>
-            <if expression="valorCompra &gt;= 150">
+            <declare name="altura" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite a sua altura em metros(exemplo: 1.70)&quot;" newline="True"/>
+            <input variable="altura"/>
+            <if expression="altura &gt;= 1.40">
                 <then>
-                    <assign variable="valorFinal" expression="valorCompra - valorDescontado"/>
-                    <output expression="&quot;o valor descontado &#233; igual a &quot; &amp; valorDescontado &amp; &quot; ,sendo assim, o valor final de sua compra &#233; &quot; &amp; valorFinal &amp; &quot;!&quot;" newline="True"/>
+                    <output expression="&quot;voc&#234; pode entrar no brinquedo!&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;parab&#233;ns! voc&#234; ganhou &quot; &amp; valorDescontado &amp; &quot; reais de cashback! e o valor final de sua compra &#233; &quot; &amp; valorCompra" newline="True"/>
+                    <output expression="&quot;voc&#234; n&#227;o pode entrar no brinquedo...&quot;" newline="True"/>
                 </else>
             </if>
         </body>
